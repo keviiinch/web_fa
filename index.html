@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barça Skeleton UI</title>
+    
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>✈️</text></svg>">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="menu ball-menu">
+        <div class="toggle">
+            <ion-icon name="share-social"></ion-icon>
+        </div>
+        <li style="--i:0;--clr:#1877f2;"><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+        <li style="--i:1;--clr:#25d366;"><a href="#"><i class="fab fa-whatsapp"></i></a></li>
+        <li style="--i:2;--clr:#1da1f2;"><a href="#"><i class="fab fa-twitter"></i></a></li>
+        <li style="--i:3;--clr:#0077b5;"><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
+        <li style="--i:4;--clr:#e4405f;"><a href="#"><i class="fab fa-instagram"></i></a></li>
+        <li style="--i:5;--clr:#333;"><a href="#"><i class="fab fa-github"></i></a></li>
+        <li style="--i:6;--clr:#ff0000;"><a href="#"><i class="fab fa-youtube"></i></a></li>
+        <li style="--i:7;--clr:#ff4500;"><a href="#"><i class="fab fa-reddit-alien"></i></a></li>
+    </div>
+
+    <div class="navigation">
+        <ul>
+            <li class="list active">
+                <a href="#">
+                    <span class="icon"><ion-icon name="home-outline"></ion-icon></span>
+                    <span class="text">Inicio</span>
+                </a>
+            </li>
+            <li class="list">
+                <a href="#">
+                    <span class="icon"><ion-icon name="person-outline"></ion-icon></span>
+                    <span class="text">Perfil</span>
+                </a>
+            </li>
+            <li class="list">
+                <a href="#">
+                    <span class="icon"><ion-icon name="chatbubble-outline"></ion-icon></span>
+                    <span class="text">Mensajes</span>
+                </a>
+            </li>
+            <li class="list">
+                <a href="#">
+                    <span class="icon"><ion-icon name="camera-outline"></ion-icon></span>
+                    <span class="text">Fotos</span>
+                </a>
+            </li>
+            <li class="list">
+                <a href="#">
+                    <span class="icon"><ion-icon name="settings-outline"></ion-icon></span>
+                    <span class="text">Ajustes</span>
+                </a>
+            </li>
+            <div class="indicator"></div>
+        </ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
